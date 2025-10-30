@@ -1,0 +1,1 @@
+Checklist para entrega: repo completo, README, docs, zip para VS Code.

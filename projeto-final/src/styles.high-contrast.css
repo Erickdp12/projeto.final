@@ -1,0 +1,10 @@
+:root {
+  --bg: #000000;
+  --fg: #ffffff;
+  --accent: #ffff00;
+}
+body.high-contrast {
+  background: var(--bg) !important;
+  color: var(--fg) !important;
+}
+.btn { background: var(--accent) !important; color: #000 !important; }
